@@ -8,7 +8,7 @@
 }
 @font-face {
         font-family:OutfitRegular;
-        src: url(fonts/Outfit-Regular.woff2);
+        src: url(fonts/Alkia.woff2);
 }
 
 
@@ -46,7 +46,7 @@ h1,h2{color:#BF222D;
 
          a:hover {background-color:#15AE03}
 
-         p{font-family: OutfitRegular}
+         p{font-family: Alkia}
 
         
 
